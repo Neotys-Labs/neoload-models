@@ -1,14 +1,14 @@
 # neoload-models
 
-This repository contains the data models, readers and writers required for script converters and other coming projects.
-
-See the [Script Converter project](https://github.com/Neotys-Labs/Script-Converter).
+This branch publishes the as-code book and schema for schema 3.1. The Java model lives in the private repository.
 
 # As-code
 
+- [doc](doc/project.md) — the reference for this schema.
+- [as-code.schema.json](as-code.schema.json) — the schema file.
+- [compatibility.json](compatibility.json) — which products read this schema.
 - [CHANGELOG.md](CHANGELOG.md) — what is new in each as-code version.
 - [FEATURE-COVERAGE.md](FEATURE-COVERAGE.md) — NeoLoad GUI features that as-code cannot express yet.
-- [neoload-project/doc/v3](neoload-project/doc/v3/README.md) — the as-code reference documentation.
 
 # Contributing
 
