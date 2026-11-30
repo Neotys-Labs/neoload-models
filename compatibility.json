@@ -1,0 +1,8 @@
+{
+	"3.0": {
+		"NeoLoad": "*",
+		"NeoLoad CheckVU CLI": "*",
+		"NeoLoad Web Onpremise": "*",
+		"NeoLoad Web Saas": "*"
+	}
+}
