@@ -423,6 +423,17 @@ file variable.
       save_to_file: false
 ```
 
+#### Project settings
+
+**`qtest.mapping_mode`** — chooses how the results are sent to qTest: `PER_SCENARIO` (default) sends one qTest
+Test Run, with its Test Case, for the global SLA and the SLAs of each User Path; `PER_USER_PATH` sends one Test
+Run, with its Test Case, for the global SLA and one for each User Path.
+
+```yaml
+project_settings:
+  qtest.mapping_mode: PER_USER_PATH
+```
+
 #### Validation
 
 Names are now validated the way the GUI validates them, so a project that as-code accepts is a
