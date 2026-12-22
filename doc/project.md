@@ -15,7 +15,7 @@ Definition has several top-level keys:
 |:------------------------------ |:---------------------------------------------- |:---------------:|:--------:|:-----:|
 | $schema                        | Optional URL of the JSON Schema used by editors to validate the file. It is ignored when the project is loaded. | -               | -        |       |
 | schemaVersion                  | Schema contract version this file is written for. Defaults to `3.0` when absent. | - | - |       |
-| name                           | The root key defining the name of the project. See [Naming rules](../CONTRIBUTING.md#naming-rules). | -               | &#x2713; |       |
+| name                           | The root key defining the name of the project. | -               | &#x2713; |       |
 | [includes](include.md)         | The definition of as-code files to be included | -               | -        | 6.10  |
 | [sla_profiles](sla-profile.md) | The definition of SLA profiles                 | -               | -        | 6.9   |
 | [variables](variables.md)      | The definition of variables                    | -               | -        |       |

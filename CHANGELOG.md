@@ -1,9 +1,7 @@
 # NeoLoad as-code — changelog
 
 All notable changes to the **released** NeoLoad as-code (YAML/JSON) DSL, newest first. Work still on
-a feature branch does not belong here; it is tracked in
-[FEATURE-COVERAGE.md](FEATURE-COVERAGE.md), which also holds the feature-by-feature comparison
-against a NeoLoad GUI `.nlp` project.
+a feature branch does not belong here.
 
 ---
 
