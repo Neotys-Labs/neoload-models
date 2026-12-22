@@ -200,6 +200,11 @@
 					"enum": ["TOKEN", "LOGIN_PWD"],
 					"description": "How the qTest server is authenticated."
 				},
+				"qtest.mapping_mode": {
+					"type": "string",
+					"enum": ["PER_SCENARIO", "PER_USER_PATH"],
+					"description": "How the results are mapped to qTest test cases: PER_SCENARIO (default) sends one qTest Test Run, with its Test Case, for the global SLA and the SLAs of each User Path; PER_USER_PATH sends one Test Run, with its Test Case, for the global SLA and one for each User Path."
+				},
 				"qtest.project_id": {
 					"type": "integer",
 					"description": "The qTest unique identifier of the qTest project in which the result will be transferred"

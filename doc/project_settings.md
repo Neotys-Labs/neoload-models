@@ -15,6 +15,7 @@ the other properties will keep the value defined from NeoLoad.
 | qtest.username                          | The username to log into qTest                                                                    | -               | -        | 7.10   |
 | qtest.password                          | The password to log into qTest as clear text or encrypted by Neoload                              | -               | -        | 7.10   |
 | qtest.auth_method                       | The way to authenticate to the qTest server. Allowed values are "TOKEN" and "LOGIN_PWD"           | -               | -        | 7.10   |
+| qtest.mapping_mode                      | How the results are mapped to qTest test cases. Allowed values are "PER_SCENARIO" (default): one qTest Test Run, with its Test Case, for the global SLA and the SLAs of each User Path, and "PER_USER_PATH": one Test Run, with its Test Case, for the global SLA and one for each User Path | -               | -        | 2026.3 |
 | qtest.project_id                        | The qTest unique identifier of the qTest project in which the result will be transferred          | -               | -        | 7.10   |
 | qtest.cycle_id                          | The qTest unique identifier of the test cycle in which the result will be transferred. This cannot be a release identifier.  | -               | -        | 7.10   |
 | qtest.create_defects                    | Enable automatic creation of Defects on failed and warning SLAs                                   | -               | -        | 7.11   |
